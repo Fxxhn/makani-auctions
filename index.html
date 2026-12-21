@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makani Auctions | Bid. Win. Drive.</title>
+  <meta name="description" content="Dubai's trusted vehicle auction marketplace. Inspected used cars, live transparent bidding, and fair deals." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Kufi+Arabic:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Brand Accent Stripe (matches letterhead) -->
+  <div class="brand-stripe"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="Makani Auctions Logo" class="logo-img" onerror="this.style.display='none'" />
+        <div class="logo-text">
+          <span class="logo-red">MAKANI</span>
+          <span class="logo-navy">AUCTIONS</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#auctions">Browse Auctions</a>
+        <a href="#sell">Sell a Car</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-primary nav-cta">Register to Bid &rsaquo;</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span> 24 vehicles ending today
+      </div>
+      <h1>Bid. Win. Drive.</h1>
+      <p class="hero-subtitle">
+        Dubai's trusted used car auction marketplace. Every vehicle inspected,
+        every bid transparent, every deal fair.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#auctions" class="btn btn-primary">Browse Auctions &rarr;</a>
+        <a href="#sell" class="btn btn-outline-light">Sell Your Car</a>
+      </div>
+
+      <div class="hero-price-tag">
+        <span class="highlight">AED 5,000 – 50,000</span> &nbsp;&middot;&nbsp; Everyday Dubai used cars
+      </div>
+
+      <div class="hero-trust">
+        <span>&#10003; All vehicles inspected</span>
+        <span>&#10003; No hidden fees</span>
+        <span>&#10003; Secure payments</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ending Soon Ticker Bar -->
+  <section class="ending-soon-bar">
+    <div class="container ticker-container">
+      <div class="ticker-label">
+        <span>&#9201;</span> ENDING SOON
+      </div>
+      <div class="ticker-items">
+        <a href="#auctions" class="ticker-item">
+          <div class="car-name"><span>2018 Toyota</span> Corolla 2.0</div>
+          <div class="car-meta"><span class="price">AED 22,500</span> 1h 08m</div>
+        </a>
+        <a href="#auctions" class="ticker-item">
+          <div class="car-name"><span>2017 Honda</span> Civic 1.6</div>
+          <div class="car-meta"><span class="price">AED 19,000</span> 2h 34m</div>
+        </a>
+        <a href="#auctions" class="ticker-item">
+          <div class="car-name"><span>2019 Nissan</span> Sunny 1.5</div>
+          <div class="car-meta"><span class="price">AED 16,500</span> 3h 50m</div>
+        </a>
+        <a href="#auctions" class="ticker-item">
+          <div class="car-name"><span>2016 Hyundai</span> Elantra 1.6</div>
+          <div class="car-meta"><span class="price">AED 14,000</span> 5h 12m</div>
+        </a>
+        <a href="#auctions" class="ticker-item">
+          <div class="car-name"><span>2018 Kia</span> Cerato 1.6</div>
+          <div class="car-meta"><span class="price">AED 17,500</span> 6h 45m</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Auctions Grid -->
+  <section id="auctions" class="featured-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Featured Auctions</h2>
+          <p>Inspected used cars. Live bidding. No hidden fees.</p>
+        </div>
+        <a href="#contact" class="view-all">View all auctions &rsaquo;</a>
+      </div>
+
+      <div class="car-grid">
+        <!-- Car Card 1 -->
+        <article class="car-card">
+          <div class="car-image-wrap">
+            <span class="condition-badge good">Good</span>
+            <span class="timer-badge">&#9201; 1h 08m</span>
+            <img src="images/car1.png" alt="2018 Toyota Corolla 2.0 XLi" />
+          </div>
+          <div class="car-body">
+            <p class="car-specs">2018 &middot; 98,000 km</p>
+            <h3>Toyota Corolla 2.0 XLi</h3>
+            <div class="bid-row">
+              <div>
+                <span class="label">Current bid</span>
+                <strong class="bid-amount">AED 22,500</strong>
+              </div>
+              <div class="text-right">
+                <span class="label">Bids</span>
+                <strong class="bid-count">14</strong>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-block">Place Bid &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Car Card 2 -->
+        <article class="car-card">
+          <div class="car-image-wrap">
+            <span class="condition-badge good">Good</span>
+            <span class="timer-badge">&#9201; 2h 34m</span>
+            <img src="images/car2.png" alt="2017 Honda Civic 1.6 EX" />
+          </div>
+          <div class="car-body">
+            <p class="car-specs">2017 &middot; 112,000 km</p>
+            <h3>Honda Civic 1.6 EX</h3>
+            <div class="bid-row">
+              <div>
+                <span class="label">Current bid</span>
+                <strong class="bid-amount">AED 19,000</strong>
+              </div>
+              <div class="text-right">
+                <span class="label">Bids</span>
+                <strong class="bid-count">9</strong>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-block">Place Bid &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Car Card 3 -->
+        <article class="car-card">
+          <div class="car-image-wrap">
+            <span class="condition-badge excellent">Excellent</span>
+            <span class="timer-badge">&#9201; 3h 50m</span>
+            <img src="images/car3.png" alt="2019 Nissan Sunny 1.5 SV" />
+          </div>
+          <div class="car-body">
+            <p class="car-specs">2019 &middot; 74,000 km</p>
+            <h3>Nissan Sunny 1.5 SV</h3>
+            <div class="bid-row">
+              <div>
+                <span class="label">Current bid</span>
+                <strong class="bid-amount">AED 16,500</strong>
+              </div>
+              <div class="text-right">
+                <span class="label">Bids</span>
+                <strong class="bid-count">11</strong>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-block">Place Bid &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Car Card 4 -->
+        <article class="car-card">
+          <div class="car-image-wrap">
+            <span class="condition-badge fair">Fair</span>
+            <span class="timer-badge">&#9201; 5h 12m</span>
+            <img src="images/car4.png" alt="2016 Hyundai Elantra 1.6 GLS" />
+          </div>
+          <div class="car-body">
+            <p class="car-specs">2016 &middot; 135,000 km</p>
+            <h3>Hyundai Elantra 1.6 GLS</h3>
+            <div class="bid-row">
+              <div>
+                <span class="label">Current bid</span>
+                <strong class="bid-amount">AED 14,000</strong>
+              </div>
+              <div class="text-right">
+                <span class="label">Bids</span>
+                <strong class="bid-count">7</strong>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-block">Place Bid &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Strip -->
+  <section id="how-it-works" class="stats-section">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <strong>5,000+</strong>
+        <span>Vehicles Sold</span>
+      </div>
+      <div class="stat-item">
+        <strong>12,000+</strong>
+        <span>Registered Bidders</span>
+      </div>
+      <div class="stat-item">
+        <strong>100%</strong>
+        <span>Verified Listings</span>
+      </div>
+      <div class="stat-item">
+        <strong>Est. 2015</strong>
+        <span>Years in Business</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Section -->
+  <section id="sell" class="cta-section">
+    <div class="container cta-grid">
+      <div class="cta-text">
+        <h2>Ready to find your next car?</h2>
+        <p>
+          Join thousands of buyers who trust Makani Auctions Organizing L.L.C.
+          for fair, transparent used car purchases every week in Dubai.
+        </p>
+        <div class="cta-buttons">
+          <a href="#auctions" class="btn btn-primary">Browse Auctions &rarr;</a>
+          <a href="#contact" class="btn btn-outline-navy">Register Free</a>
+        </div>
+      </div>
+      <div class="cta-image">
+        <img src="images/showroom.png" alt="Customers viewing vehicles at Makani Auctions Dubai" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div class="brand-stripe"></div>
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-red">MAKANI</span>
+          <span class="logo-white">AUCTIONS</span>
+        </div>
+        <p class="footer-arabic">ماكاني لتنظيم المزادات العلنية وإدارتها ذ.م.م</p>
+        <p class="footer-desc">
+          The UAE's trusted vehicle auction marketplace. Verified listings,
+          transparent bidding, fair deals — since 2015.
+        </p>
+        <ul class="contact-list">
+          <li>&#128222; <a href="tel:+97142273711">+971 4 227 3711</a></li>
+          <li>&#9993; <a href="mailto:info@makaniauctions.com">info@makaniauctions.com</a></li>
+          <li>&#128205; P.O. Box 116014, Dubai, United Arab Emirates</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Auctions</h4>
+        <ul>
+          <li><a href="#auctions">Browse All Vehicles</a></li>
+          <li><a href="#auctions">Ending Soon</a></li>
+          <li><a href="#auctions">Recently Added</a></li>
+          <li><a href="#how-it-works">How Bidding Works</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Sellers</h4>
+        <ul>
+          <li><a href="#sell">Sell Your Car</a></li>
+          <li><a href="#how-it-works">Seller Guide</a></li>
+          <li><a href="#how-it-works">Vehicle Inspection</a></li>
+          <li><a href="#contact">Fees &amp; Terms</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#how-it-works">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Makani Auctions Organizing L.L.C. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
